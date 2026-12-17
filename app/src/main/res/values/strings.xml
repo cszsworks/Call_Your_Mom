@@ -1,3 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Call_Your_Mom</string>
+    <string name="app_name">Call your mother</string>
+    <string name="phone_hint">Mother’s phone number</string>
+    <string name="save">Save number</string>
+    <string name="call">Call her</string>
+    <string name="set_time">Set reminder time</string>
+    <string name="reminder_at">Daily reminder: %1$s</string>
+    <string name="no_reminder">No reminder set</string>
+    <string name="history">History</string>
+    <string name="called">✔ Called</string>
+    <string name="not_called">✘ No call</string>
+    <string name="did_you_talk">Did you talk to her?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="saved">Saved</string>
+    <string name="no_number">Save a phone number first</string>
+    <string name="no_dialer">No phone app found</string>
+    <string name="reminder_text">Have you called your mother today?</string>
+    <string name="channel_name">Daily reminder</string>
 </resources>

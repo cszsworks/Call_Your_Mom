@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hívd fel anyukádat</string>
+    <string name="phone_hint">Anyukád telefonszáma</string>
+    <string name="save">Szám mentése</string>
+    <string name="call">Felhívom</string>
+    <string name="set_time">Emlékeztető beállítása</string>
+    <string name="reminder_at">Napi emlékeztető: %1$s</string>
+    <string name="no_reminder">Nincs emlékeztető beállítva</string>
+    <string name="history">Előzmények</string>
+    <string name="called">✔ Felhívtad</string>
+    <string name="not_called">✘ Nem volt hívás</string>
+    <string name="did_you_talk">Sikerült beszélnetek?</string>
+    <string name="yes">Igen</string>
+    <string name="no">Nem</string>
+    <string name="saved">Elmentve</string>
+    <string name="no_number">Előbb ments el egy telefonszámot</string>
+    <string name="no_dialer">Nem található telefonalkalmazás</string>
+    <string name="reminder_text">Felhívtad ma anyukádat?</string>
+    <string name="channel_name">Napi emlékeztető</string>
+</resources>
