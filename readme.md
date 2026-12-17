@@ -16,7 +16,7 @@ A tárcsázóból visszatérve az app megkérdezi, hogy sikerült-e beszélnetek
 | `MainActivity.kt` | Felület, hívás, előzmények |
 | `CallDatabase.kt` | Adatbázis |
 | `Settings.kt` | Beállítások |
-| `ReminderScheduler.kt` | Ébresztés időzítése |
+| `ReminderScheduler.kt` | Értesítés időzítése |
 | `ReminderReceiver.kt` | Értesítés |
 | `BootReceiver.kt` | Emlékeztető visszaállítása (pl. újraindítás után) |
 
